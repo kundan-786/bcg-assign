@@ -1,0 +1,43 @@
+.world-map-container {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.world-map-container svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.world-map-svg {
+  background: transparent;
+}
+
+/* Map city point tooltip */
+.map-tooltip {
+  position: fixed;
+  transform: translate(12px, 12px);
+  z-index: 100;
+  pointer-events: none;
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 0.85rem;
+  color: #e2e8f0;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  min-width: 120px;
+}
+
+.map-tooltip-name {
+  font-weight: 600;
+  color: #f1f5f9;
+  margin-bottom: 4px;
+}
+
+.map-tooltip-metrics {
+  color: #94a3b8;
+  font-size: 0.8rem;
+}

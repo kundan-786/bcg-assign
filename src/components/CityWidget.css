@@ -1,0 +1,105 @@
+.city-widget {
+  flex: 0 0 auto;
+  width: 220px;
+  min-width: 200px;
+  background: #1e293b;
+  border: 1px solid #1e3a5f;
+  border-radius: 12px;
+  padding: 16px;
+  cursor: pointer;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
+}
+
+.city-widget:hover {
+  border-color: #38bdf8;
+  box-shadow: 0 4px 20px rgba(56, 189, 248, 0.15);
+}
+
+.city-widget:focus {
+  outline: 2px solid #38bdf8;
+  outline-offset: 2px;
+}
+
+.city-widget-title {
+  margin: 0 0 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #f1f5f9;
+}
+
+.city-widget-metrics {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.metric-block {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.metric-label {
+  font-size: 0.75rem;
+  color: #94a3b8;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.metric-value-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.metric-value {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #f1f5f9;
+}
+
+.metric-value.percent {
+  font-size: 1rem;
+}
+
+.mini-chart-wrap {
+  height: 36px;
+  margin-top: 2px;
+}
+
+/* Recharts tooltip for mini chart */
+.chart-tooltip-bullet {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-size: 0.8rem;
+  color: #e2e8f0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.chart-tooltip-label {
+  color: #94a3b8;
+}
+
+.chart-tooltip-value {
+  font-weight: 600;
+  color: #38bdf8;
+}
+
+/* Vertical alignment: narrower widgets */
+.widgets-vertical .city-widget {
+  width: 100%;
+  min-width: 180px;
+}
+
+@media (max-width: 600px) {
+  .city-widget {
+    width: 200px;
+    min-width: 180px;
+  }
+}
